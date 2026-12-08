@@ -18,7 +18,7 @@
     <link href="assets/style.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
       <div class="container">
         <a class="navbar-brand" href="index.html">Mindful Momentum</a>
         <button
@@ -50,7 +50,7 @@
         <div class="container">
           <p class="eyebrow">Resources</p>
           <h1>Trusted information and support.</h1>
-          <p class="mb-0 fs-4">
+          <p class="subtitle">
             This site uses public-health sources. It is for education and does not replace
             individual medical advice.
           </p>
@@ -61,45 +61,47 @@
           <h2>Sources used</h2>
           <ul class="source-list">
             <li>
-              <a href="https://www.cdc.gov/yrbs/youth-health-in-focus/sleep.html">
+              <a target="_blank" href="https://www.cdc.gov/yrbs/youth-health-in-focus/sleep.html">
                 Centers for Disease Control and Prevention (CDC): Sleep—Youth Risk Behavior Survey
               </a>
               — teen sleep recommendation and school focus information.
             </li>
             <li>
-              <a href="https://www.cdc.gov/healthy-schools/sleep/">
+              <a target="_blank" href="https://www.cdc.gov/healthy-schools/sleep/">
                 CDC Healthy Schools: Sleep and Health
               </a>
               — sleep, concentration, and academic performance.
             </li>
             <li>
-              <a href="https://health.nih.gov/health-topics-a-z/healthy-sleep">
+              <a target="_blank" href="https://health.nih.gov/health-topics-a-z/healthy-sleep">
                 National Institutes of Health: Healthy Sleep
               </a>
               — age-based sleep recommendations and sleep habits.
             </li>
             <li>
-              <a href="https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects">
+              <a
+                target="_blank"
+                href="https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"
+              >
                 National Heart, Lung, and Blood Institute: How Sleep Affects Your Health
               </a>
               — sleep and mood/brain function.
             </li>
             <li>
-              <a href="https://www.myplate.gov/eat-healthy/what-is-myplate">USDA MyPlate</a>
+              <a target="_blank" href="https://www.myplate.gov/eat-healthy/what-is-myplate">
+                USDA MyPlate
+              </a>
               — flexible food-group guidance.
             </li>
             <li>
-              <a href="https://www.myplate.gov/tip-sheet/healthy-eating-teens">
+              <a target="_blank" href="https://www.myplate.gov/tip-sheet/healthy-eating-teens">
                 USDA MyPlate: Healthy Eating for Teens
               </a>
               — teen-focused nutrition ideas.
             </li>
           </ul>
           <p>
-            <small>
-              Last reviewed: November 2026. Links open in a new browser tab when your browser is set
-              to do so.
-            </small>
+            <small>Last reviewed: November 2026. Source links open in a new tab.</small>
           </p>
         </div>
       </section>
@@ -130,17 +132,13 @@
         </div>
       </section>
     </main>
-    <footer class="footer py-4">
-      <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-        <span>
-          ©
-          <span data-year></span>
-          Mindful Momentum
-        </span>
-        <span>
+    <footer class="footer">
+      <div class="container text-center">
+        <p>© 2026 Mindful Momentum</p>
+        <p>
           Educational information, not medical advice.
-          <a href="resources.html">Sources & support</a>
-        </span>
+          <a class="footer-link" href="resources.html">Sources & support</a>
+        </p>
       </div>
     </footer>
     <script
@@ -148,6 +146,5 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script src="assets/app.js"></script>
   </body>
 </html>

@@ -21,7 +21,7 @@
     <link href="assets/style.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
       <div class="container">
         <a class="navbar-brand" href="index.html">Mindful Momentum</a>
         <button
@@ -60,25 +60,14 @@
                 support your brain and body. Find realistic ideas for school days, practices, work,
                 and everything else.
               </p>
-              <a class="btn btn-light btn-lg me-2" href="sleep.html">Start with sleep</a>
-              <a class="btn btn-outline-light btn-lg" href="resources.html">See sources</a>
+              <a class="btn btn-primary btn-lg me-2" href="sleep.html">Start with sleep</a>
+              <a class="btn btn-outline-primary btn-lg" href="resources.html">See sources</a>
             </div>
             <div class="col-lg-5">
-              <div
-                class="hero-visual"
-                role="img"
-                aria-label="Illustration of a moon, an open book, and a sprouting plant"
-              >
-                <svg viewBox="0 0 260 260" aria-hidden="true">
-                  <path d="M178 43a72 72 0 1 0 39 130A82 82 0 1 1 178 43Z" fill="#d9c8ff" />
-                  <path d="M48 171q37-20 74 0v48q-37-20-74 0Z" fill="#b8e6ff" />
-                  <path d="M122 171q37-20 74 0v48q-37-20-74 0Z" fill="#fff" />
-                  <path d="M130 190v-60" stroke="#8ee9c5" stroke-width="7" />
-                  <path
-                    d="M130 152q-33-10-30-39 31 4 30 39Zm1 19q31-4 32-36-29 4-32 36Z"
-                    fill="#8ee9c5"
-                  />
-                </svg>
+              <div class="hero-visual">
+                <i class="bi bi-moon-stars"></i>
+                <i class="bi bi-book"></i>
+                <i class="bi bi-flower1"></i>
               </div>
             </div>
           </div>
@@ -101,60 +90,51 @@
           </div>
           <div class="row g-4">
             <div class="col-md-4">
-              <article class="card topic-card">
+              <div class="card topic-card">
                 <div class="card-body p-4">
-                  <div class="icon-circle"><i class="bi bi-moon-stars" aria-hidden="true"></i></div>
+                  <div class="icon-box"><i class="bi bi-moon-stars"></i></div>
                   <h3 class="mt-4">Sleep & energy</h3>
                   <p>
                     Why 8–10 hours matters for teens, plus ways to make your schedule work for you.
                   </p>
-                  <a href="sleep.html" class="stretched-link">
-                    Explore sleep
-                    <span class="visually-hidden">and energy</span>
-                  </a>
+                  <a href="sleep.html" class="btn btn-primary">Explore sleep</a>
                 </div>
-              </article>
+              </div>
             </div>
             <div class="col-md-4">
-              <article class="card topic-card purple">
+              <div class="card topic-card purple-top">
                 <div class="card-body p-4">
-                  <div class="icon-circle">
-                    <i class="bi bi-brightness-high" aria-hidden="true"></i>
+                  <div class="icon-box purple-box">
+                    <i class="bi bi-brightness-high"></i>
                   </div>
                   <h3 class="mt-4">Mood & focus</h3>
                   <p>
                     Notice the connection without blaming yourself—and use small supports during
                     busy days.
                   </p>
-                  <a href="mood-focus.html" class="stretched-link">
-                    Explore mood
-                    <span class="visually-hidden">and focus</span>
-                  </a>
+                  <a href="mood-focus.html" class="btn btn-primary">Explore mood</a>
                 </div>
-              </article>
+              </div>
             </div>
             <div class="col-md-4">
-              <article class="card topic-card green">
+              <div class="card topic-card green-top">
                 <div class="card-body p-4">
-                  <div class="icon-circle"><i class="bi bi-basket2" aria-hidden="true"></i></div>
+                  <div class="icon-box green-box"><i class="bi bi-basket2"></i></div>
                   <h3 class="mt-4">Food & fuel</h3>
                   <p>
                     Flexible ways to include foods that help you feel ready—no food rules or
                     restrictive diets.
                   </p>
-                  <a href="fuel.html" class="stretched-link">
-                    Explore food
-                    <span class="visually-hidden">and fuel</span>
-                  </a>
+                  <a href="fuel.html" class="btn btn-primary">Explore food</a>
                 </div>
-              </article>
+              </div>
             </div>
           </div>
         </div>
       </section>
       <section class="section">
         <div class="container">
-          <div class="text-center mx-auto" style="max-width: 50rem">
+          <div class="text-center intro-text">
             <p class="eyebrow text-success">The big picture</p>
             <h2>Health information should fit real life.</h2>
             <p>
@@ -180,17 +160,13 @@
         </div>
       </section>
     </main>
-    <footer class="footer py-4">
-      <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-        <span>
-          ©
-          <span data-year></span>
-          Mindful Momentum
-        </span>
-        <span>
+    <footer class="footer">
+      <div class="container text-center">
+        <p>© 2026 Mindful Momentum</p>
+        <p>
           Educational information, not medical advice.
-          <a href="resources.html">Sources & support</a>
-        </span>
+          <a class="footer-link" href="resources.html">Sources & support</a>
+        </p>
       </div>
     </footer>
     <script
@@ -198,6 +174,5 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script src="assets/app.js"></script>
   </body>
 </html>
