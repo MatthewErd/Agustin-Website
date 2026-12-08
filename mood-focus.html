@@ -1,152 +1,84 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta
-      name="description"
-      content="How sleep, mood, and focus connect for high school students."
-    />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mood & Focus | Mindful Momentum</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/style.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/style.css" rel="stylesheet">
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <!-- Menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
       <div class="container">
         <a class="navbar-brand" href="index.html">Mindful Momentum</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#nav"
-          aria-controls="nav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="nav">
-          <ul class="navbar-nav ms-auto">
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="sleep.html">Sleep & energy</a></li>
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="mood-focus.html">Mood & focus</a>
-            </li>
-            <li class="nav-item"><a class="nav-link" href="fuel.html">Food & fuel</a></li>
+            <li class="nav-item"><a class="nav-link" href="sleep.html">Sleep</a></li>
+            <li class="nav-item"><a class="nav-link active" href="mood-focus.html">Mood & Focus</a></li>
+            <li class="nav-item"><a class="nav-link" href="fuel.html">Food</a></li>
             <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
           </ul>
         </div>
       </div>
     </nav>
-    <main>
-      <header class="page-header">
-        <div class="container">
-          <div class="row align-items-center">
-            <div class="col-md-9">
-              <p class="eyebrow">Mood & focus</p>
-              <h1>Focus is a skill—and a condition.</h1>
-              <p class="subtitle">
-                Your sleep, stress, food, surroundings, and workload can all affect how your brain
-                feels in class.
-              </p>
-            </div>
-            <div class="col-md-3 text-center">
-              <i class="bi bi-brightness-high-fill page-icon"></i>
-            </div>
-          </div>
-        </div>
-      </header>
-      <section class="section section-soft">
-        <div class="container">
-          <div class="row g-4">
-            <div class="col-lg-7">
-              <h2>What the connection can look like</h2>
-              <p>
-                A short night can show up as feeling more irritable, less motivated, or mentally
-                foggy. It can also make it harder to pay attention or remember what you studied. One
-                rough night does not define your ability; patterns are the useful thing to notice.
-              </p>
-              <p>
-                Be curious instead of judgmental:
-                <em>“What might help me get through this next hour?”</em>
-              </p>
-            </div>
-            <div class="col-lg-5">
-              <div class="quick">
-                <strong>Two-minute reset:</strong>
-                sip water, look away from the screen, take five slow breaths, stretch your
-                shoulders, and choose one next task. A reset does not replace sleep—it can make a
-                hard moment more manageable.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="section">
-        <div class="container">
-          <h2 class="text-center mb-4">Build a focus-friendly study block</h2>
-          <div class="row g-4">
-            <div class="col-md-4">
-              <div class="callout">
-                <h3>1. Name one task</h3>
-                <p>Use a specific start: “read two pages” or “solve questions 1–3.”</p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="callout">
-                <h3>2. Reduce friction</h3>
-                <p>
-                  Put only what you need on the desk. If possible, silence notifications for one
-                  short block.
-                </p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="callout">
-                <h3>3. Take a real break</h3>
-                <p>
-                  After a focused stretch, stand up, move, or talk to someone before the next block.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="section section-soft">
-        <div class="container">
-          <h2>Support is part of the plan</h2>
-          <p>
-            Stress, anxiety, depression, learning differences, and family responsibilities can make
-            sleep and focus harder. Reaching out to a counselor, trusted adult, teacher, coach, or
-            healthcare professional is a strength. You deserve support that respects your life and
-            culture.
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer class="footer">
-      <div class="container text-center">
-        <p>© 2026 Mindful Momentum</p>
-        <p>
-          Educational information, not medical advice.
-          <a class="footer-link" href="resources.html">Sources & support</a>
-        </p>
+
+    <!-- Banner -->
+    <div class="banner">
+      <div class="container">
+        <h1>Mood & Focus</h1>
+        <p>Sleep, stress, food, and homework all affect how your brain feels in class.</p>
       </div>
-    </footer>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
+    </div>
+
+    <!-- How it connects -->
+    <div class="container section">
+      <h2>How it connects</h2>
+      <p>A short night can make you more cranky, less motivated, or foggy. One bad night doesn't define you. Look for patterns instead.</p>
+      <p class="tip">Two-minute reset: drink water, look away from the screen, take five slow breaths, and pick one next task.</p>
+    </div>
+
+    <!-- Study steps -->
+    <div class="container section">
+      <h2>How to study with focus</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <h3>1. Pick one task</h3>
+            <p>Be specific, like "read two pages" or "do questions 1-3."</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <h3>2. Clear your desk</h3>
+            <p>Keep only what you need. Silence your phone if you can.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <h3>3. Take a real break</h3>
+            <p>Stand up, move, or talk to someone before you start again.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Get help -->
+    <div class="container section">
+      <h2>Getting support</h2>
+      <p>Stress, anxiety, and family responsibilities can make sleep and focus harder. Talking to a counselor, teacher, coach, or doctor is a strength.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>© 2026 Mindful Momentum. Not medical advice. <a href="resources.html">Sources</a></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>

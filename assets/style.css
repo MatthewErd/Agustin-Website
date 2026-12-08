@@ -1,160 +1,48 @@
-/* ===== Whole page ===== */
+/* Whole page */
 body {
-  font-family: "Times New Roman", Times, serif;
-  background-color: white;
-  color: #222222;
-  font-size: 17px;
+  font-family: Arial, sans-serif;
 }
 
-h1,
-h2,
-h3 {
-  color: #003f7f;
+h1, h2, h3 {
+  color: navy;
 }
 
-a {
-  color: #0645ad;
-}
-
-a:hover {
-  color: #551a8b;
-}
-
-/* ===== Navigation bar ===== */
+/* Menu bar */
 .navbar {
-  background-color: #003f7f;
+  background-color: navy;
 }
 
-.nav-link:hover {
-  text-decoration: underline;
+/* Big blue box at the top of each page */
+.banner {
+  background-color: lightblue;
+  padding: 40px;
 }
 
-/* ===== Top banners (home page hero + page headers) ===== */
-.hero,
-.page-header {
-  background-color: #e6f0ff;
-  padding: 50px 0px;
-  border-bottom: 2px solid #003f7f;
-}
-
-.eyebrow {
-  color: #006b3c;
-  font-weight: bold;
-}
-
-.subtitle {
-  font-size: 22px;
-  margin-bottom: 0px;
-}
-
-.page-icon {
-  font-size: 80px;
-  color: #003f7f;
-}
-
-/* Box with the moon, book, and flower icons on the home page */
-.hero-visual {
-  background-color: white;
-  border: 1px solid #003f7f;
-  max-width: 300px;
-  margin: 20px auto;
-  padding: 20px;
-  text-align: center;
-}
-
-.hero-visual i {
-  font-size: 60px;
-  color: #003f7f;
-  margin: 0px 8px;
-}
-
-/* ===== Page sections ===== */
+/* Space around each part of the page */
 .section {
-  padding: 40px 0px;
+  padding: 30px;
 }
 
-.section-soft {
-  background-color: #f5f5f5;
-}
-
-.intro-text {
-  max-width: 800px;
-  margin: 0px auto;
-}
-
-/* ===== Cards and boxes ===== */
-.card {
-  border: 1px solid #999999;
-  border-radius: 0px;
-}
-
-.callout {
-  border: 1px solid #999999;
-  background-color: white;
-  padding: 20px;
-}
-
-.quick {
-  background-color: #e9f7ef;
-  border-left: 4px solid #198754;
+/* Green tip box */
+.tip {
+  background-color: lightgreen;
   padding: 15px;
 }
 
-/* Colored stripe on top of the home page cards */
-.topic-card {
-  border-top: 4px solid #003f7f;
+/* Cards */
+.card {
+  padding: 20px;
+  margin-bottom: 20px;
 }
 
-.purple-top {
-  border-top: 4px solid #6f42c1;
-}
-
-.green-top {
-  border-top: 4px solid #198754;
-}
-
-/* Square that holds each card's icon */
-.icon-box {
-  width: 55px;
-  height: 55px;
-  background-color: #003f7f;
-  color: white;
-  font-size: 26px;
-  text-align: center;
-  line-height: 55px;
-}
-
-.purple-box {
-  background-color: #6f42c1;
-}
-
-.green-box {
-  background-color: #198754;
-}
-
-/* Big numbers on the home page */
-.stat {
-  color: #003f7f;
-  font-size: 34px;
-  font-weight: bold;
-}
-
-.stat-label {
-  color: #555555;
-}
-
-/* List of sources on the resources page */
-.source-list li {
-  margin-bottom: 10px;
-}
-
-/* ===== Footer ===== */
+/* Bottom of the page */
 .footer {
-  background-color: #003f7f;
+  background-color: navy;
   color: white;
-  padding: 20px 0px 5px 0px;
+  padding: 20px;
+  text-align: center;
 }
 
-.footer-link {
+.footer a {
   color: white;
 }
